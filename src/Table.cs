@@ -13,6 +13,7 @@ namespace Ucu.Poo.Restaurant
         public Table(int number)
         {
             this.Number = number;
+            this.order = new Order(); 
         }
 
         public void Ocupy()

@@ -14,9 +14,12 @@ namespace Ucu.Poo.Restaurant
         {
             Dish burger = new Dish("Burger", 5.99, false);
             Dish salad = new Dish("Salad", 4.99, true);
+            Dish chivito = new Dish("Chivito", 250, false); 
             Menu menu = new Menu();
             menu.AddDish(burger);
             menu.AddDish(salad);
+            OrderHome homeOne = new OrderHome();
+            homeOne.AddOrderHome(chivito);
             Table oneTable = new Table(1);
             Waiter waiter = new Waiter("John");
             waiter.AssignTable(oneTable);
