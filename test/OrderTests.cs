@@ -13,7 +13,7 @@ namespace Ucu.Poo.Restaurant.Tests
 
             order.AddToOrder(dish);
 
-            Assert.That(order.HasOrders(), Is.True);
+            Assert.That(order.HasDishes(), Is.True);
         }
 
         [Test]
@@ -23,7 +23,7 @@ namespace Ucu.Poo.Restaurant.Tests
             Dish dish = new Dish("Pasta", 12.99, true);
             order.AddToOrder(dish);
 
-            bool hasOrders = order.HasOrders();
+            bool hasOrders = order.HasDishes();
 
             Assert.That(hasOrders, Is.True);
         }
@@ -33,7 +33,7 @@ namespace Ucu.Poo.Restaurant.Tests
         {
             Order order = new Order();
 
-            bool hasOrders = order.HasOrders();
+            bool hasOrders = order.HasDishes();
 
             Assert.That(hasOrders, Is.False);
         }

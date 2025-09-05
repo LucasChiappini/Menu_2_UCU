@@ -33,7 +33,7 @@ namespace Ucu.Poo.Restaurant
 
         public bool HasOrders()
         {
-            return this.order.Count > 0;
+            return this.order.HasDishes(); // hice lo mismo que hice en los anteriores para que ande. tuve que crear un metodo para saber si tiene platos.
         }
     }
 }
